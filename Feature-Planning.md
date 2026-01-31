@@ -4,3 +4,4 @@ Managing a list of features to add.
 * Contemplating a hosted version - Let me know if you'd rather just hit this app over the Internet, and if you'd help support the costs of running it (buy me a beer button or the like) (upcoming)
 * Working through dependencies to make sure standalone/lan version will run on a raspberry pi (in progress)
 * SOTA spotting (upcoming)
+* Modify POTA to show diff of local time vs spot time. (upcoming) fjp

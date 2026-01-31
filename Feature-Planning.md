@@ -6,3 +6,4 @@ Managing a list of features to add.
 * SOTA spotting (upcoming)
 * Modify POTA to show diff of local time vs spot time. (upcoming) fjp
 * Need a configuration page (upcoming) fjp
+* Fullscreen mode (upcoming) fjp

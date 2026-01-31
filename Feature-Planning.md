@@ -5,9 +5,9 @@ Managing a list of features to add.
 * <del>Working through dependencies to make sure standalone/lan version will run on a raspberry pi (complete)</del>
 * SOTA spotting (upcoming)
 * Modify POTA to show diff of local time vs spot time. (upcoming) fjp
-* Need a configuration page (upcoming) fjp
-* Fullscreen mode (upcoming) fjp
-* Rename Edit to config (upcoming) fjp
+* <del>Need a configuration page (completed) fjp</del>
+* <del>Fullscreen mode (Completed) fjp</del>
+* <del>Rename Edit to config (Completed) fjp</del>
 * Make it when you are selecting a country in the activations it centers the map on the selected country. (upcoming) fjp
 * when selecting a spot show that spot's local time (upcoming) fjp
 * Add more Keplerian/astronomical data (upcoming) sch

@@ -11,4 +11,4 @@ Managing a list of features to add.
 * Make it when you are selecting a country in the activations it centers the map on the selected country. (upcoming) fjp
 * when selecting a spot show that spot's local time (upcoming) fjp
 * Add more Keplerian/astronomical data (upcoming) sch
-* Add options to add/remove widgets from the view in the configuration page (upcoming) sch
+* <del>Add options to add/remove widgets from the view in the configuration page (completed) sch</del>

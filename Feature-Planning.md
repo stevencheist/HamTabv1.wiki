@@ -12,3 +12,4 @@ Managing a list of features to add.
 * when selecting a spot show that spot's local time (upcoming) fjp
 * Add more Keplerian/astronomical data (upcoming) sch
 * <del>Add options to add/remove widgets from the view in the configuration page (completed) sch</del>
+* Make it so pota spots can be filtered by band also (upcoming) sch

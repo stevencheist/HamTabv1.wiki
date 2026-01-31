@@ -7,3 +7,4 @@ Managing a list of features to add.
 * Modify POTA to show diff of local time vs spot time. (upcoming) fjp
 * Need a configuration page (upcoming) fjp
 * Fullscreen mode (upcoming) fjp
+* Rename Edit to config (upcoming) fjp

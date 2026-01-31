@@ -9,3 +9,4 @@ Managing a list of features to add.
 * Fullscreen mode (upcoming) fjp
 * Rename Edit to config (upcoming) fjp
 * Make it when you are selecting a country in the activations it centers the map on the selected country. (upcoming) fjp
+* when selecting a spot show that spot's local time (upcoming) fjp

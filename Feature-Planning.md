@@ -5,3 +5,4 @@ Managing a list of features to add.
 * Working through dependencies to make sure standalone/lan version will run on a raspberry pi (in progress)
 * SOTA spotting (upcoming)
 * Modify POTA to show diff of local time vs spot time. (upcoming) fjp
+* Need a configuration page (upcoming) fjp

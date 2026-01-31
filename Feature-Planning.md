@@ -8,3 +8,4 @@ Managing a list of features to add.
 * Need a configuration page (upcoming) fjp
 * Fullscreen mode (upcoming) fjp
 * Rename Edit to config (upcoming) fjp
+* Make it when you are selecting a country in the activations it centers the map on the selected country. (upcoming) fjp

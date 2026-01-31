@@ -10,6 +10,6 @@ Managing a list of features to add.
 * <del>Rename Edit to config (Completed) fjp</del>
 * Make it when you are selecting a country in the activations it centers the map on the selected country. (upcoming) fjp
 * when selecting a spot show that spot's local time (upcoming) fjp
-* Add more Keplerian/astronomical data (upcoming) sch
+* <del>Add more Keplerian/astronomical data (upcoming) sch</del>
 * <del>Add options to add/remove widgets from the view in the configuration page (completed) sch</del>
 * Make it so pota spots can be filtered by band also (upcoming) sch

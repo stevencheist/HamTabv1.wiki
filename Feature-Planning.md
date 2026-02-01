@@ -13,7 +13,7 @@ Managing a list of features to add.
 * <del>Add more Keplerian/astronomical data (upcoming) sch</del>
 * <del>Add options to add/remove widgets from the view in the configuration page (completed) sch</del>
 * <del>Make it so pota spots can be filtered by band also (completed) sch</del>
-* In the config menu provide an option to only show frequencies available at your license level.  Make it when you hover over your callsign it shows your license level. (upcoming) fjp
+* <del>In the config menu provide an option to only show frequencies available at your license level.  Make it when you hover over your callsign it shows your license level. (upcoming) fjp</del>
 * on the timzone lines have it show on either side of the line what timzeone it is and what the offset from UTC is. (upcoming) fjp
 * add a daylight savings time indicator (upcoming) fjp
 * Add a tribute to Elwood Downey creator of hamclock. (upcoming) fjp

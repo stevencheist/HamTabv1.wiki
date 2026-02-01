@@ -12,5 +12,5 @@ Managing a list of features to add.
 * when selecting a spot show that spot's local time (upcoming) fjp
 * <del>Add more Keplerian/astronomical data (upcoming) sch</del>
 * <del>Add options to add/remove widgets from the view in the configuration page (completed) sch</del>
-* Make it so pota spots can be filtered by band also (upcoming) sch
+* <del>Make it so pota spots can be filtered by band also (completed) sch</del>
 * In the config menu provide an option to only show frequencies available at your license level.  Make it when you hover over your callsign it shows your license level. (upcoming) fjp

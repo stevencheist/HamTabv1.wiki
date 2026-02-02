@@ -15,7 +15,7 @@ Managing a list of features to add.
 * <del>Make it so pota spots can be filtered by band also (completed) sch</del>
 * <del>In the config menu provide an option to only show frequencies available at your license level.  Make it when you hover over your callsign it shows your license level. (upcoming) fjp</del>
 * on the timzone lines have it show on either side of the line what timzeone it is and what the offset from UTC is. (upcoming) fjp
-* add a daylight savings time indicator (upcoming) fjp
+* <del>add a daylight savings time indicator (completed) fjp</del>
 * Add a tribute to Elwood Downey creator of hamclock. (upcoming) fjp
 * <del>Add map center toggle buttons (QTH / Prime Meridian / Spot) to HamMap widget header with localStorage persistence (completed) sch</del>
 * <del>Add spot age column showing elapsed time since each spot was reported, with periodic auto-refresh (completed) sch</del>

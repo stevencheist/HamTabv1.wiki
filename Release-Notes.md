@@ -1,0 +1,400 @@
+# Release Notes
+
+Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
+
+---
+
+## v0.27.2 (2026-02-06)
+
+**SEO & Documentation**
+
+- Add HTML meta tags, Open Graph, Twitter Cards, JSON-LD structured data
+- Add `<noscript>` fallback content for search engine crawlers
+- Add robots.txt, sitemap.xml, manifest.json (hostedmode)
+- Optimize package.json keywords and README for GitHub search
+- Add SEO asset checklist to CLAUDE.md
+
+---
+
+## v0.27.1 (2026-02-05)
+
+**Developer Experience — Merge Conflict Reduction**
+
+- Reorganize server.js imports into labeled section blocks
+- Add defensive DOM checks (`if (!el) return`) to prevent crashes from missing elements
+- Add section comment headers throughout server.js and client modules
+- Standardize code organization to reduce merge conflicts between branches
+
+---
+
+## v0.27.0 (2026-02-05)
+
+**DE/DX Widget Enhancements**
+
+- Add sunrise/sunset countdowns to DE and DX info panels
+- Theme-specific DE/DX color variables for all 4 themes
+- HamClock theme polish — canonical green/cyan/amber palette matching real HamClock
+- Map tile swap per theme (political basemap for HamClock theme)
+
+---
+
+## v0.26.0 (2026-02-05)
+
+**HamClock Theme Rebuild + DE/DX Widget + Map Markers**
+
+- Rename old "HamClock" theme → "Terminal" (retro green CRT style)
+- Add new HamClock theme — dark background with green/cyan/amber matching real HamClock by WB0OEW
+- Add **DE/DX Info widget** — station info panels showing DE and DX location details
+- Add **sun sub-solar point marker** on map with tooltip
+- Add **moon sub-earth point marker** on map with phase and illumination tooltip
+- Add **NCDXF beacon markers** on map — color-coded by active transmit frequency
+
+---
+
+## v0.25.0 (2026-02-05)
+
+**Phase 5 — Contests, DXpeditions & NCDXF Beacons**
+
+- Add **Contests widget** — WA7BNM contest calendar with card list, click to open contest page
+- Add **DXpeditions widget** — NG3K RSS feed with card list, click to open expedition details
+- Add **NCDXF Beacons widget** — 18-beacon real-time rotation schedule across 5 HF frequencies (14/18/21/24/28 MHz), 3-minute cycle display
+- Add `/api/contests` server endpoint (WA7BNM RSS proxy with XML parsing)
+- Add `/api/dxpeditions` server endpoint (NG3K RSS proxy with XML parsing)
+
+---
+
+## v0.24.0 (2026-02-05)
+
+**Mobile Phase 1 — Make It Usable**
+
+- Add `getLayoutMode()` breakpoint detection — desktop (>1024px) / tablet (768-1024px) / mobile (<768px)
+- Remove hardcoded 800px min-width that forced horizontal scroll on phones
+- Add stacked widget layout (`position: static`) on mobile/tablet
+- Add vertical header reflow on narrow screens
+- Enlarge touch targets to 44px minimum, 16px font to prevent iOS auto-zoom
+- Disable widget drag/resize on non-desktop layouts
+- Cap all modals to 95vw on mobile
+- Add horizontal scroll wrapper for spots table on narrow screens
+- Simplify LCARS header on mobile (disable elbow cutout, stack layout)
+
+---
+
+## v0.23.0 (2026-02-05)
+
+**Space Weather History Widget (P1.3)**
+
+- Add **Space Weather History widget** with 5 canvas-drawn graphs:
+  - 90-day Solar Flux Index trend with good/excellent threshold lines
+  - 7-day K-index color-coded bar chart (green/yellow/red) with storm thresholds
+  - 7-day X-ray flux log-scale line chart with A/B/C/M/X flare class boundaries
+  - 7-day solar wind speed line chart with color-segmented zones (green/yellow/red)
+  - 7-day Bz/Bt signed line chart with Bt overlay
+- Tab-based graph selector within widget
+- Fix: Bz tab data key mapping (`'bz'` → `'mag'` data key)
+
+---
+
+## v0.22.5 (2026-02-05)
+
+**LCARS Theme Readability Fix**
+
+- Add contrast overrides for surface2 backgrounds in LCARS theme
+- Fix prop-metric and map-center buttons with explicit background colors
+- Fix LCARS clock panels — blue-bell background, gold border, black text for readability
+
+---
+
+## v0.22.3 (2026-02-05)
+
+**LCARS Theme Polish**
+
+- Restyle LCARS header as canonical Drexler elbow + thin bars layout
+- Fix LCARS elbow sizing, z-index stacking, and content clipping
+- Add LCARS-specific animations and hover/active state colors
+- Gold callsign text, firm min-width constraints, no-shrink flex
+
+---
+
+## v0.22.2 (2026-02-05)
+
+**Version Regression Fix**
+
+- Fix version collision from parallel development — bump to resolve merge conflict
+- Fix LCARS theme text contrast (shared)
+
+---
+
+## v0.22.0 (2026-02-05)
+
+**Theme Engine + Built-in Presets (P8.1 Phase 1)**
+
+- Add **theme engine** — CSS variable swapping with `applyTheme()` on `:root`
+- Add **Default theme** — existing dark color scheme packaged as theme object
+- Add **LCARS theme** — Star Trek TNG-inspired orange/blue/purple palette with rounded pill shapes
+- Add **HamClock theme** — dark background with green/cyan familiar to HamClock users
+- Add theme persistence via `hamtab_theme` localStorage key
+- Add **Appearance tab** in config modal with visual theme swatches
+- Add per-theme `bodyClass` for CSS shape overrides (`.theme-lcars`, `.theme-hamclock`)
+
+---
+
+## v0.21.5 (2026-02-05)
+
+**OpenAPI / Swagger API Documentation**
+
+- Add OpenAPI 3.0 spec (`openapi.yaml`) documenting all `/api/` endpoints
+- Add Swagger UI at `/api/docs` for interactive API exploration
+- Add `swagger-ui-express` and `yamljs` dependencies
+
+---
+
+## v0.21.4 (2026-02-05)
+
+**Merge Conflict Resolution**
+
+- Version bump after merging parallel development work
+
+---
+
+## v0.21.3 (2026-02-05)
+
+**VOACAP Real-Time K-index Corrections**
+
+- Add real-time K-index degradation to VOACAP predictions — reliability reduced during geomagnetic storms
+- Feedback relay through hamtab.net for lanmode installations ([#97](https://github.com/stevencheist/HamTabv1/issues/97))
+- Remove VOACAP debug logging from production
+
+---
+
+## v0.21.2 (2026-02-05)
+
+**VOACAP Container Performance**
+
+- Fix VOACAP matrix timeout on Cloudflare container — reduce target count, increase timeout to 180s
+- Add `fallbackReason` field to `/api/voacap` response for debugging
+
+---
+
+## v0.21.1 (2026-02-05)
+
+**VOACAP Bridge Diagnostics**
+
+- Add `/api/voacap/status` diagnostics endpoint — shows engine availability, spawn attempts, last error, uptime
+- Fix silent error swallowing in VOACAP bridge startup
+
+---
+
+## v0.21.0 (2026-02-05)
+
+**Keyless ISS Tracking + SGP4 Orbit Path**
+
+- Replace N2YO API dependency for ISS with client-side SGP4 orbit propagation via satellite.js
+- Add ISS orbital ground track line on map
+- ISS position updates without requiring an N2YO API key
+
+---
+
+## v0.20.2 (2026-02-05)
+
+**VOACAP Client Retry**
+
+- Client retries VOACAP fetch every 30s when server returns simplified model (Python still loading)
+
+---
+
+## v0.20.1 (2026-02-05)
+
+**VOACAP Cache Tuning**
+
+- Reduce simplified VOACAP response cache from 1 hour to 30 seconds
+- Non-overlapping widget layout with collision detection ([Phase 8](https://github.com/stevencheist/HamTabv1/blob/main/ROADMAP.md))
+- Responsive modal sizing — viewport-relative with `min(92vw, XXpx)` pattern
+- Operator info section in header made larger and bolder
+
+---
+
+## v0.20.0 (2026-02-05)
+
+**VOACAP Bridge Resilience**
+
+- Add persistent respawn loop — retries every 30s for 5 minutes if Python isn't ready at startup
+- Handles container environments where Python/numpy may load slowly
+
+---
+
+## v0.19.2 (2026-02-05)
+
+**VOACAP Startup Pings**
+
+- Retry startup pings for 30s to handle slow Python init in containers (numpy import can take 10-20s)
+
+---
+
+## v0.19.1 (2026-02-05)
+
+**VOACAP Batch Predictions**
+
+- Batch all 24h × N-target predictions into single IPC call (`predict_matrix`)
+- Eliminates 144+ separate stdin/stdout round-trips per request
+- Fixes timeout issues on slower hardware
+
+---
+
+## v0.19.0 (2026-02-05)
+
+**VOACAP Integration via dvoacap-python (P3.1)**
+
+- Add **VOACAP bridge** (`voacap-bridge.js`) — manages Python child process for real HF propagation predictions
+- Add **VOACAP worker** (`voacap-worker.py`) — JSON-RPC over stdin/stdout using dvoacap PredictionEngine
+- Auto-detect Python 3.11+ (`python3.13` → `python3.12` → `python3.11` → `python3` → `python`)
+- Auto-add user site-packages to `PYTHONPATH` for `pip install --user` installs
+- Simplified server-side fallback model when Python unavailable
+- Revert SNR thresholds to ITU standard (CW: 39 dB, SSB: 73 dB, FT8: 2 dB)
+
+---
+
+## v0.18.0 (2026-02-04)
+
+**REL Heatmap Propagation Overlay**
+
+- Add **REL heatmap overlay** — canvas-drawn reliability map showing propagation to every point on Earth
+- Add **circle overlay** — concentric range rings scaled by reliability percentage
+- Color-coded gradient from red (poor) through yellow to green (excellent)
+- Configurable power, mode, takeoff angle, and path type cycle buttons
+
+---
+
+## v0.17.0 (2026-02-04)
+
+**VOACAP DE→DX Widget Redesign**
+
+- Redesign HF Propagation widget as **VOACAP DE→DX** — 24-hour × 8-band reliability matrix
+- Color-coded cells (red/yellow/green) with reliability percentages
+- Click any cell to see SNR, mode, and hop count
+- Interactive parameter buttons: Power (5W/100W/1kW), Mode (CW/SSB/FT8), TOA (3°/5°/10°/15°), Path (Short/Long)
+- Overview mode (multi-target average) and single DX target mode (click spot on map)
+- Dark cell gaps and outlined now-marker for readability
+
+---
+
+## v0.16.1 (2026-02-04)
+
+**Config Modal Redesign ([#96](https://github.com/stevencheist/HamTabv1/issues/96))**
+
+- Reorganize settings into **3 tabs**: Station, Display, Services
+- Modal capped at 80% viewport height with scrolling — OK button always reachable
+- Server PID file for clean process management
+
+---
+
+## v0.16.0 (2026-02-04)
+
+**Config Modal Tabs**
+
+- Tab-based config modal with Station / Display / Services sections
+- Scrollable content area with responsive sizing
+
+---
+
+## v0.15.0 (2026-02-04)
+
+**Widget Close Buttons**
+
+- Add close (X) button to widget headers for quick hide/show
+
+---
+
+## v0.14.0 (2026-02-04)
+
+**Units, My Spots, Long Path**
+
+- Add **units toggle** — metric (km, °C) / imperial (mi, °F) in config
+- Add **"My Spots" highlighting** — gold highlight when your callsign is the activator
+- Add **long path display** — dimmer dashed geodesic line on map
+- Add table column sorting — click headers to sort by callsign, freq, mode, time, age
+
+---
+
+## v0.13.0 (2026-02-04)
+
+**PDF User Guide + Documentation System**
+
+- Add user guide build system (Markdown → PDF via Puppeteer)
+- Content covers all widgets, data sources, filters, configuration, and troubleshooting
+- Screenshots directory structure for widget and UI documentation
+
+---
+
+## v0.12.0 (2026-02-04)
+
+**PSKReporter Integration**
+
+- Add PSKReporter spot source with "Live Spots" — shows where your signal is being received
+- Map paths from DE to receiving stations
+
+---
+
+## v0.10.0 (2026-02-04)
+
+**Per-Band Propagation Predictions**
+
+- Add per-band reliability percentages based on solar data
+- Color-coded band condition predictions
+
+---
+
+## v0.9.0 (2026-02-04)
+
+**Advanced Features**
+
+- Multi-satellite tracking with N2YO API
+- Enhanced filter system with band, mode, country, state, grid square
+- Multi-source spot integration (POTA + SOTA + DXC)
+
+---
+
+## v0.6.0 (2026-02-03)
+
+**GitHub Releases Update Checker**
+
+- Replace git-based update checker with GitHub Releases API
+- Works without git installed (zip downloads, scp deploys)
+- Green dot indicator when update available, one-click apply
+
+---
+
+## v0.2.0 (2026-02-03)
+
+**Solar Images + Moon Phase**
+
+- Add SDO solar images with animated time-lapse frame cycling
+- Add canvas-drawn moon phase disc with illumination percentage
+- Add Raspberry Pi install script (`install.sh`)
+- Save WU API key to .env from browser config
+
+---
+
+## v0.1.0 (2026-02-03)
+
+**Version Tracking**
+
+- Add build-time version injection via esbuild `define`
+- Split app.js into ES modules with esbuild IIFE bundling
+- Version displayed in header
+
+---
+
+## v1.0.0 → v0.1.0 (2026-02-03)
+
+**Initial Release**
+
+- POTA activations dashboard with Express backend
+- Leaflet map with dark tiles and clustered markers
+- Solar indices widget (SFI, sunspots, A/K index, X-ray)
+- HF band conditions in header
+- Lunar / EME widget with moon phase and path loss
+- Weather integration (NWS + Weather Underground)
+- Day/night terminator (gray line) overlay
+- Draggable, resizable widgets with localStorage persistence
+- Self-signed TLS for LAN HTTPS access
+- Security hardening (helmet CSP, rate limiting, SSRF prevention, XSS prevention)

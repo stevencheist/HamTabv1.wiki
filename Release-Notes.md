@@ -4,6 +4,46 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.29.0 (2026-02-07)
+
+**Progressive Responsive Scaling (P8.0b)**
+
+- Add 3-zone responsive scaling system replacing hard breakpoints:
+  - **Zone A** (>= 1200px): full scale, unchanged desktop behavior
+  - **Zone B** (660–1200px): CSS `scale()` transform shrinks widget area proportionally — no stored positions modified
+  - **Zone C** (< 660px): reflow to scrollable columnar grid with widgets ordered by priority
+- Drag and resize disabled during scaling (Zone B) and reflow (Zone C)
+- Works identically in both float mode and grid mode
+- Smooth continuous transitions — no jarring layout jumps between breakpoints
+- Laptops (900–1200px) now get proportionally scaled content instead of tablet-mode gaps
+
+---
+
+## v0.28.2 (2026-02-06)
+
+**Compact Header Toggle**
+
+- Add compact header checkbox in Appearance config tab
+- Slim header mode shrinks header to ~28px, hides weather/name, single-line clocks
+- Theme-specific overrides for all 4 themes (Default, LCARS, Terminal, HamClock)
+- Flash prevention via `localStorage` check before first paint
+
+---
+
+## v0.28.0 (2026-02-06)
+
+**Server Refactoring & Deployment Reliability**
+
+- Extract server config to `server-config.js` — deployment mode detection, port/CORS/helmet config
+- Extract TLS to `server-tls.js` — self-signed cert generation (lanmode only)
+- Extract startup to `server-startup.js` — HTTP/HTTPS listener startup
+- Add `/api/health` endpoint for container health checks
+- Fix missing `https` import that broke outbound API calls
+- Fix widget visibility and close button behavior in grid mode
+- Add post-merge validation checklist (syntax check, duplicate detection)
+
+---
+
 ## v0.27.2 (2026-02-06)
 
 **SEO & Documentation**

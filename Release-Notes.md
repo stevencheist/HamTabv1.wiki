@@ -6,7 +6,7 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ## v0.31.0 (2026-02-08)
 
-**Discord Community Integration**  
+**Discord Community Integration**   
 
 - Add Discord release notification workflow — publishes formatted embed to `#releases` channel on every GitHub Release
 - Add GitHub webhook for issues/PRs to Discord "requests-and-issues" channel

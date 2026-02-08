@@ -4,6 +4,22 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.33.0 (2026-02-08)
+
+**Watch List Modes — Red / Only / Not**
+
+- New **Filters** tab in Config with per-source watch list editor
+- Three rule modes: **Red** (highlight matching spots), **Only** (show only matching spots), **Not** (exclude matching spots)
+- Four match types: Callsign (strips portable suffixes), DXCC (country/entity), Grid (prefix match), Reference (POTA park / SOTA summit)
+- Rules apply independently per source (POTA, SOTA, DXC, PSK)
+- Red-highlighted rows get a tinted background with accent border; gold my-spot highlight takes visual precedence
+- Filter precedence: Only rules narrow first, Not rules exclude next, Red rules highlight without filtering
+- Rules persist in localStorage across sessions
+- Ref type selector hidden for DXC and PSK sources (not applicable)
+- Duplicate rule detection prevents adding the same mode+type+value twice
+
+---
+
 ## v0.32.1 (2026-02-08)
 
 **Grid Layout Default**

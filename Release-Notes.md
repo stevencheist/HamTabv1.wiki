@@ -4,6 +4,20 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.32.0 (2026-02-08)
+
+**Widget Slot Enforcement & Grid Assignment Fix**
+
+- Add slot counter in grid mode Display tab — shows "N / M slots" next to Widgets title
+- Disable unchecked widget checkboxes when slot limit is reached (greyed out with not-allowed cursor)
+- Amber warning when more widgets are enabled than slots allow (e.g. "10 / 4 slots — excess hidden in grid")
+- Force-check and lock HamMap checkbox in grid mode (map occupies fixed center cell, not a numbered slot)
+- Counter and limits react immediately to checkbox changes, layout mode toggle, permutation dropdown, and theme changes
+- Fix widget re-add bug — toggling a widget on in the Display tab now immediately assigns it to an empty grid cell
+- Grid assignments automatically reconcile with visibility on every render, so widgets no longer silently disappear
+
+---
+
 ## v0.31.0 (2026-02-08)
 
 **Discord Community Integration**   

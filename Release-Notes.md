@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.32.1 (2026-02-08)
+
+**Grid Layout Default**
+
+- New installs now default to grid mode (3L-3R) instead of free float
+- Existing users with a saved layout preference are unaffected
+
+---
+
 ## v0.32.0 (2026-02-08)
 
 **Widget Slot Enforcement & Grid Assignment Fix**

@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.33.2 (2026-02-08)
+
+**Watch List Editor Moved to Filters Widget**
+
+- Watch list editor now lives inside the Filters widget as a collapsible accordion — no longer buried in Config
+- Shows rules for the active source tab only (switches automatically when you change POTA/SOTA/DXC/PSK tabs)
+- Removed the separate "Filters" tab from Config panel
+- Updated user guide and widget help text
+
+---
+
 ## v0.33.1 (2026-02-08)
 
 **License Class Alignment**

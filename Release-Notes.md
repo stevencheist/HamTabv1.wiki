@@ -4,6 +4,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.31.0 (2026-02-08)
+
+**Discord Community Integration**
+
+- Add Discord release notification workflow — publishes formatted embed to `#releases` channel on every GitHub Release
+- Add GitHub webhook for issues/PRs to Discord "requests-and-issues" channel
+- Add Discord logo button in header bar linking to community server
+- Add Discord invite message in feedback modal with link to community discussion
+- Discord button styled for all 4 themes (Default, LCARS, Terminal, HamClock) and slim header mode
+
+---
+
 ## v0.29.0 (2026-02-07)
 
 **Progressive Responsive Scaling (P8.0b)**

@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.33.1 (2026-02-08)
+
+**License Class Alignment**
+
+- Moved license class label (e.g. `[GENERAL]`) below the callsign instead of inline — prevents text from being cut off in narrow header layouts
+
+---
+
 ## v0.33.0 (2026-02-08)
 
 **Watch List Modes — Red / Only / Not**

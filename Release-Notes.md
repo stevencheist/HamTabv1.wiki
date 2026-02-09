@@ -4,6 +4,31 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.34.1 (2026-02-09)
+
+**Cache-Control & Edge Caching Optimization (Tier 2 + Tier 3)**
+
+Performance and cost optimization that reduces Cloudflare Worker invocations and container CPU usage by caching API responses at both the browser and edge levels.
+
+**Tier 2 — Browser cache headers for 13 additional endpoints:**
+- Spot feeds: POTA (30s), DX Cluster (15s), PSKReporter (2m), PSK heard (2m), SOTA (30s)
+- Satellite positions (5s), satellite passes (2m)
+- ISS position (5s)
+- Weather conditions (5m), weather alerts (2m), general weather (2m)
+- Callsign lookups (1h — these rarely change)
+- VOACAP predictions (5m)
+
+**Tier 3 — Cloudflare Worker edge caching (hostedmode):**
+- Cloudflare Cache API now intercepts cacheable GET requests before they hit the container
+- Cache key normalization: lat/lon rounded to ~11km buckets so nearby users share cached responses, query params sorted for deterministic keys, user-specific params stripped
+- `X-Cache: HIT/MISS` response header for monitoring cache effectiveness
+- Only 2xx responses are cached; errors always pass through
+- Diagnostic, per-user, and mutating endpoints (`/api/health`, `/api/settings`, `/api/feedback`) bypass edge cache entirely
+
+**Estimated impact:** ~60-67% reduction in Worker invocations and container CPU at scale, combined with Tier 1 (v0.31.2).
+
+---
+
 ## v0.34.0 (2026-02-08)
 
 **4 New Built-in Themes**

@@ -4,6 +4,19 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.34.0 (2026-02-08)
+
+**4 New Built-in Themes**
+
+- **Rebel** — Warm desert outpost palette with blazing orange accents and olive green highlights
+- **Imperial** — Cold steel command deck with ice blue highlights and gunmetal surfaces
+- **Neon** — Digital grid aesthetic with neon cyan glow effects on widgets, headers, and controls
+- **Steampunk** — Brass, gears, and gaslight with polished copper accents and aged parchment text
+- All themes available in the Appearance tab of Config — no copyrighted material, just the feel
+- HamTab now has 8 built-in themes total
+
+---
+
 ## v0.33.2 (2026-02-08)
 
 **Watch List Editor Moved to Filters Widget**

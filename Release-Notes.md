@@ -4,6 +4,32 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.35.0 (2026-02-09)
+
+**Graceful Shutdown & Port Cleanup**
+
+Server reliability improvement that adds proper signal handling and connection draining, eliminating stale-port EADDRINUSE errors on restart.
+
+**Signal handling:**
+- SIGTERM and SIGINT now trigger graceful connection drain instead of crashing
+- 10-second force-exit timeout if drain stalls
+- Double Ctrl+C guard prevents double-shutdown crash
+- VOACAP Python child process properly terminated (stdin.end → 1s grace → force kill)
+
+**EADDRINUSE protection:**
+- Clear error message with platform-specific troubleshooting commands (lsof/netstat)
+- No stack traces — just actionable instructions
+
+**PID file management:**
+- `server.pid` written on startup, cleaned up on every exit path
+- `uncaughtException` and `unhandledRejection` handlers log error and clean up PID
+
+**Service manager integration (lanmode):**
+- systemd: `KillSignal=SIGTERM`, `KillMode=mixed`, `TimeoutStopSec=15`
+- NSSM (Windows): Graceful Ctrl+C stop methods, auto-restart on crash with 5s delay
+
+---
+
 ## v0.34.1 (2026-02-09)
 
 **Cache-Control & Edge Caching Optimization (Tier 2 + Tier 3)**

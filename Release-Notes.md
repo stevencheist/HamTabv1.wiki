@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.37.2 (2026-02-11)
+
+**Band Conditions: HF/VHF Tabs + Tighter Spacing**
+
+- Added HF Bands / VHF tab switcher — VHF conditions hidden behind tab instead of always below
+- Tightened prop summary and table row spacing for a more compact widget
+- Reduces overall widget height further
+
+---
+
 ## v0.37.1 (2026-02-11)
 
 **Band Conditions: Compact Color-Coded Table**

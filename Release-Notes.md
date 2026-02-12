@@ -4,6 +4,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.4 (2026-02-11) — Lanmode only
+
+**Install Script Fix**
+
+- Fixed `install.sh` skipping the systemd service prompt if `npm install` or `npm run build` failed
+- `set -e` was killing the script before reaching the "Start HamTab on boot?" prompt
+- npm install/build failures now show a warning with manual recovery steps instead of aborting
+- Service is still installed and enabled even if the build fails (just not started until fixed)
+- Closes #101
+
+---
+
 ## v0.36.3 (2026-02-11) — Lanmode only
 
 **Update System Permissions Fix**

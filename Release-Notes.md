@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.3-hostedmode (2026-02-11) — Hostedmode only
+
+**API Docs Redirect**
+
+- Visiting `hamtab.net/api` now redirects to `/api/docs/` (Swagger API documentation)
+- Matches existing behavior on lanmode installs
+- Closes #105
+
+---
+
 ## v0.36.4 (2026-02-11) — Lanmode only
 
 **Install Script Fix**

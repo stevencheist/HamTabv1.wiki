@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.39.0 (2026-02-12)
+
+**DXpedition Time Filter + Map Marker Toggle**
+
+- **Time filter dropdown** in the DXpeditions widget header — filter by Active Now, Within 1 Week, Within 1 Month, Within 6 Months, or All. Active DXpeditions always show regardless of filter. Persisted in localStorage
+- **DXpedition Markers toggle** — new checkbox in Map Overlays config to show/hide DXpedition orange circle markers on the map (default: on)
+- Map markers respect both the time filter and the overlay toggle — what you see in the widget is what shows on the map
+- Updated help text for both DXpeditions and Map widgets
+
+---
+
 ## v0.38.2 (2026-02-12)
 
 **DXpeditions Widget Grid Fix**

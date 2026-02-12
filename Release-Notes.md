@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.38.1 (2026-02-12)
+
+**DX Path Tracks + iPad Fullscreen Fix**
+
+- **DX Paths overlay:** New map overlay draws band-colored great circle lines from your location to every visible spot — see at a glance which bands are open and where. Toggle via Map Overlays gear > "DX Paths (band-colored)". Uses the customizable band color palette (closes #110)
+- **iPad fullscreen fix:** Header clocks now shrink at tablet widths (768-1023px) so the fullscreen button is no longer covered on 10.5" iPads (closes #113)
+
+---
+
 ## v0.38.0 (2026-02-12)
 
 **Contest Widget Polish + DXpedition Map Markers**

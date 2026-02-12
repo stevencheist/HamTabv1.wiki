@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.37.3 (2026-02-12)
+
+**Map Zoom: Wider World View**
+
+- Lowered map minimum zoom from 2 to 1 — users can now zoom out further to see more of the world at once (closes #121)
+
+---
+
 ## v0.37.2 (2026-02-11)
 
 **Band Conditions: HF/VHF Tabs + Tighter Spacing**

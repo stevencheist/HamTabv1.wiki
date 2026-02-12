@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.38.2 (2026-02-12)
+
+**DXpeditions Widget Grid Fix**
+
+- Fixed DXpeditions widget overflowing its grid cell — added flex containment so the card list fills available space and scrolls internally, matching the Contests widget pattern
+
+---
+
 ## v0.38.1 (2026-02-12)
 
 **DX Path Tracks + iPad Fullscreen Fix**

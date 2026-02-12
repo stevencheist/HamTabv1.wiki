@@ -4,6 +4,20 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.37.1 (2026-02-11)
+
+**Band Conditions: Compact Color-Coded Table**
+
+- Redesigned Band Conditions widget from card grid to compact color-coded table
+  - Each HF band is one row with Day and Night cells side by side
+  - Cells use continuous color gradient (green → yellow → red) matching VOACAP matrix style
+  - Reliability % displayed as text inside each colored cell
+  - Hover tooltip shows band name and condition label
+- Widget is ~60% shorter — no scrolling needed for all 10 bands
+- VHF Conditions section uses tighter row layout below the table
+
+---
+
 ## v0.37.0 (2026-02-11)
 
 **Band Conditions: Side-by-Side Day/Night + VHF Conditions**

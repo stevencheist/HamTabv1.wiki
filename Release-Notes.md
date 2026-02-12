@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.3 (2026-02-11)
+
+**Feedback Rate Limit Raised**
+
+- Increased feedback submission limit from 3 to 10 per day per IP
+- Active testers were hitting the cap during testing sessions
+- Honeypot bot protection remains active alongside the rate limit
+- Closes #103
+
+---
+
 ## v0.36.3-hostedmode (2026-02-11) — Hostedmode only
 
 **API Docs Redirect**

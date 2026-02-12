@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.38.0 (2026-02-12)
+
+**Contest Widget Polish + DXpedition Map Markers**
+
+- **Contests:** Client-side real-time status evaluation — contests now transition from upcoming to active (green "NOW" badge) and auto-remove when past, without waiting for the 6-hour server cache refresh
+- **DXpeditions:** Orange circle markers plotted on the map for DXpedition locations — bright orange for active, dimmer for upcoming. Hover tooltip shows callsign, entity, dates, and status
+- ~300-entry DXCC entity coordinate lookup on server enriches DXpedition API responses with lat/lon
+- Updated widget help text for both Contests and DXpeditions
+
+---
+
 ## v0.37.3 (2026-02-12)
 
 **Map Zoom: Wider World View**

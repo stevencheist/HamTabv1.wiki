@@ -4,6 +4,21 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.37.0 (2026-02-11)
+
+**Band Conditions: Side-by-Side Day/Night + VHF Conditions**
+
+- Band Conditions widget now shows day and night predictions simultaneously in a 2-column layout
+  - Day column has orange border, night column has blue border
+  - No more toggling — see both at a glance
+- Added VHF Conditions section below HF bands
+  - Shows Aurora status (northern hemisphere)
+  - Shows E-Skip status by region (North America, Europe, EU 6m, EU 4m)
+  - Data from HamQSL — updates with solar data refresh
+- Updated help text to explain the new layout and VHF section
+
+---
+
 ## v0.36.3 (2026-02-11)
 
 **Feedback Rate Limit Raised**

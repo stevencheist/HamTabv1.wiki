@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.0 (2026-02-11)
+
+**WWFF Source, MUF Map Overlay, Band Color Customization**
+
+- **WWFF (World Wide Flora & Fauna) source tab** — New spot source alongside POTA, SOTA, DXC, and PSK. Shows activators from the worldwide Flora & Fauna program, especially popular in Europe. Includes reference links, watch list support, and all standard filters.
+- **MUF map overlay** — Real-time Maximum Usable Frequency image overlay from prop.kc2g.com. Toggle in Map Overlays config (gear icon on the map widget). Shows a color-filled map of worldwide MUF conditions, auto-refreshes every 15 minutes.
+- **Band color customization** — Customize the color assigned to each amateur band in the Live Spots widget and map lines. Color pickers in Config > Appearance tab with a reset-to-defaults button.
+
+---
+
 ## v0.34.0 (2026-02-08)
 
 **4 New Built-in Themes**

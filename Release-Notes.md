@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.2 (2026-02-11)
+
+**License Privilege Filter on All Sources**
+
+- "My privileges" filter now available on all source tabs (POTA, SOTA, DXC, WWFF, PSK) — previously POTA only
+- Filters spots outside your US license class frequency/mode privileges regardless of data source
+
+---
+
 ## v0.36.1 (2026-02-11)
 
 **Documentation Update**

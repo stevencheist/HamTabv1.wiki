@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.1 (2026-02-11)
+
+**Documentation Update**
+
+- Updated README and user guide for v0.36.0 features: WWFF source, MUF map overlay, band color customization
+- Themes list updated from 4 to 8 across all docs
+- Watch list Ref match type now documented for WWFF
+
+---
+
 ## v0.36.0 (2026-02-11)
 
 **WWFF Source, MUF Map Overlay, Band Color Customization**

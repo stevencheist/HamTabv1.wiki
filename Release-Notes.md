@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.36.3 (2026-02-11) — Lanmode only
+
+**Update System Permissions Fix**
+
+- Added pre-flight permissions check to the auto-update endpoint
+- Before downloading and applying an update, tests write access to the install directory and node_modules
+- If permissions are wrong (common after `sudo` installs), shows a clear error with the fix command instead of crashing with a cryptic EACCES error
+- Fixes Raspberry Pi update failures caused by root-owned files in `/opt/hamtab`
+
+---
+
 ## v0.36.2 (2026-02-11)
 
 **License Privilege Filter on All Sources**

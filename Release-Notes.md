@@ -4,6 +4,21 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.43.0 (2026-02-12)
+
+**Docker Support**
+
+- Official Docker image at `stevencheist/hamtab` on Docker Hub
+- Multi-stage build with full VOACAP propagation support (Python 3 + dvoacap-python)
+- Multi-architecture: linux/amd64 + linux/arm64 (Raspberry Pi 4/5, Synology, TrueNAS, Unraid)
+- Docker Compose file included for easy deployment
+- Self-signed TLS certs persist via `/app/certs` volume
+- Health check endpoint at `/api/health`
+- Auto-publish to Docker Hub on GitHub Release via CI/CD workflow
+- Quick start: `docker run -d -p 3000:3000 -p 3443:3443 stevencheist/hamtab`
+
+---
+
 ## v0.39.1 (2026-02-12)
 
 **Visibility-Gated Polling**

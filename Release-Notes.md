@@ -4,6 +4,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.39.1 (2026-02-12)
+
+**Visibility-Gated Polling**
+
+- Hidden widgets no longer fetch data or run timers, reducing CPU, network, and memory usage
+- Beacon 1-second timer stops entirely when the Beacons widget is hidden (biggest CPU savings)
+- Satellite tracking, VOACAP, Live Spots, Space Weather, DXpeditions, Contests, DE/DX, Solar, and Lunar fetches are all skipped when their widget is off
+- VOACAP and DXpedition data still fetches if the corresponding map overlay is active, even when the widget is hidden
+- When you re-enable a widget in Settings, its data loads immediately so it appears populated
+
+---
+
 ## v0.39.0 (2026-02-12)
 
 **DXpedition Time Filter + Map Marker Toggle**

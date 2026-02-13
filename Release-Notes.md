@@ -12,13 +12,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
-## v0.45.0 (2026-02-12) — Steven
+## v0.45.0 (2026-02-12)
 
 **Map Overlays: Tropics Lines, Weather Radar, Symbol Legend**
 
-- **Tropic lines overlay** — show Cancer/Capricorn/Equator on the map
-- **Weather radar overlay** — NEXRAD radar tiles via Iowa State Mesonet
-- **Symbol legend** — map icon legend popup
+Three new toggleable map overlays accessible via the map gear icon:
+
+- **Tropics & Arctic Lines** — Draws five major latitude circles on the map: Arctic Circle (66.5°N), Tropic of Cancer (23.4°N), Equator (0°), Tropic of Capricorn (23.4°S), and Antarctic Circle (66.5°S). Arctic/Antarctic lines are light blue dashed, tropics are warm orange dashed, and the equator is a solid yellow line. Labels automatically reposition as you pan the map
+- **Weather Radar** — Global precipitation tile layer from [RainViewer](https://www.rainviewer.com/) (free, no API key). Semi-transparent overlay at 35% opacity with 5-minute auto-refresh. New `/api/weather/radar` server endpoint caches RainViewer's latest radar frame for 5 minutes
+- **Map Legend** — Compact panel in the bottom-right corner showing color keys for all marker and line types on the map: POTA/SOTA/DX Cluster/WWFF/PSKReporter spot markers, DXpedition markers (active vs upcoming), sun/moon sub-points, gray line, geodesic paths, and NCDXF beacons
+
+All three overlays persist in localStorage and work alongside existing overlays (lat/lon grid, MUF, D-RAP, etc.).
 
 ---
 

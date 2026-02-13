@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.44.1 (2026-02-12)
+
+**Quick Wins: Contest Dates, Orientation, Mobile Zoom**
+
+- **Contest date formatting** — dates now show as "Sat Feb 8, 00:00z – Sun Feb 9, 23:59z" instead of raw RSS text
+- **Orientation change handler** — map recalculates size when mobile/tablet is rotated
+- **Mobile zoom buttons** — enlarged to 36x36px for easier touch targets on phones
+
+---
+
 ## v0.44.0 (2026-02-12)
 
 **DE/DX Live Clocks + Stopwatch Widget**

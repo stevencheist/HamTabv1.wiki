@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.44.0 (2026-02-12)
+
+**DE/DX Live Clocks + Stopwatch Widget**
+
+- **DE/DX Info upgraded with live clocks** — large time displays at the top of each panel. DE shows your local time, DX shows the approximate local time at the selected station's location (or UTC when no spot is selected). Updates every second with visibility gating
+- **Stopwatch / Timer widget** — dual-mode timer for contest operations and general use. Stopwatch mode counts up with lap tracking; Countdown mode has presets including a 10-minute FCC station ID reminder. Display flashes when countdown reaches zero
+
+---
+
 ## v0.39.1 (2026-02-12)
 
 **Visibility-Gated Polling**

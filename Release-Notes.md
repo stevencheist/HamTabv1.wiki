@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.44.2 (2026-02-12)
+
+**Quick Wins: Grayscale Mode, VOACAP Debounce, Satellite Performance**
+
+- **Grayscale mode** — new toggle in Appearance settings desaturates the entire UI, useful for e-ink displays or reduced distraction
+- **VOACAP parameter debounce** — rapid power/mode/TOA/path button clicks batch into a single server fetch (300ms), with instant UI feedback on the parameter bar
+- **Satellite position diffing** — markers and footprint circles skip DOM updates when the position delta is less than ~1.1 km, reducing render overhead
+- **N2YO cache key fix** — satellite position cache now includes rounded observer coordinates, preventing stale data when your location changes
+
+---
+
 ## v0.44.1 (2026-02-12)
 
 **Quick Wins: Contest Dates, Orientation, Mobile Zoom**

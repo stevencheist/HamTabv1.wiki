@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.44.3 (2026-02-12)
+
+**Weather Text Readability (closes #131)**
+
+- **Disable weather backgrounds** — new toggle in Config > Appearance removes gradient overlays from the local clock, showing weather data in standard theme colors for better readability on low-contrast displays
+- **Improved text shadows** — all weather background text now has stronger shadows for better default contrast, even without disabling backgrounds
+
+---
+
 ## v0.44.2 (2026-02-12)
 
 **Quick Wins: Grayscale Mode, VOACAP Debounce, Satellite Performance**

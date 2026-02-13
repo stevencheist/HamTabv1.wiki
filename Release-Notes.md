@@ -4,6 +4,24 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.45.1 (2026-02-12)
+
+**Fix lanmode auto-update build failure**
+
+- **esbuild moved to production dependencies** — the auto-update ran `npm install --production` which skipped devDependencies, then `npm run build` failed with "Cannot find package 'esbuild'". Moving esbuild to dependencies fixes one-click updates on Raspberry Pi and other lanmode installs.
+
+---
+
+## v0.45.0 (2026-02-12) — Steven
+
+**Map Overlays: Tropics Lines, Weather Radar, Symbol Legend**
+
+- **Tropic lines overlay** — show Cancer/Capricorn/Equator on the map
+- **Weather radar overlay** — NEXRAD radar tiles via Iowa State Mesonet
+- **Symbol legend** — map icon legend popup
+
+---
+
 ## v0.44.3 (2026-02-12)
 
 **Weather Text Readability (closes #131)**

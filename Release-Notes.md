@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.45.2 (2026-02-14)
+
+**Fix Live Spots stuck on "Loading..." (#133)**
+
+- **Live Spots error handling** — When the PSKReporter API was unreachable (network error, timeout, 502), the Live Spots widget would show "Loading..." forever with no feedback. Now shows "PSKReporter unavailable — retrying" so users know what's happening. The widget automatically retries every 5 minutes.
+
+---
+
 ## v0.45.1 (2026-02-12)
 
 **Fix lanmode auto-update build failure**

@@ -4,6 +4,19 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.50.0 (2026-02-14)
+
+**Interactive grid assignment UI (shared)**
+
+- **Click-to-assign grid preview** — Grid preview cells in the config modal now show both the cell name (L1, R2, etc.) and the abbreviated widget name (OTA, Sol, Band, etc.). Click any cell to open a picker dropdown listing available widgets.
+- **Swap logic** — Assigning a widget that's already in another cell performs a swap, so no assignments are lost.
+- **Cell badges** — In grid mode, each widget checkbox shows a `[L1]`-style badge indicating its cell assignment.
+- **Auto-assign/unassign** — Checking a widget in grid mode auto-assigns it to the first empty cell. Unchecking frees its cell.
+- **Staged assignments** — Changes are staged during the config session and only committed to the live grid on OK, instead of always resetting to defaults.
+- **Permutation change** — Switching grid layouts resets staged assignments to the new layout's defaults.
+
+---
+
 ## v0.49.2 (2026-02-14)
 
 **Grid preview spans + Reset Grid button (shared)**

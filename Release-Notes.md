@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.49.2 (2026-02-14)
+
+**Grid preview spans + Reset Grid button (shared)**
+
+- Grid preview in config modal now visually shows spanned cells — absorbed cells merge into the spanning cell with a "+N" label and accent highlight.
+- **Reset Grid button** added below the grid preview in the Display tab. Resets widget assignments, spans, and track sizes to defaults for the current permutation.
+
+---
+
 ## v0.49.1 (2026-02-14)
 
 **Span-aware slot enforcement (shared)**

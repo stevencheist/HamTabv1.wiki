@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.46.2 (2026-02-14)
+
+**Update Diagnostics Debug Page (lanmode only)**
+
+- **`/update-debug` page** — New standalone diagnostics page that dry-run tests every step of the auto-update process: GitHub API reachability, zip URL resolution, write permissions, disk space, npm/unzip/esbuild availability. Each check reports pass/fail/warn with structured detail. Includes "Copy Results" button to paste JSON into GitHub issues.
+- **`/api/update/diagnostics` endpoint** — Server endpoint backing the debug page. Runs 10 environment and update-readiness checks without actually applying any update.
+- **Failure link** — When the update dot turns red (update failed), the label text now links directly to the diagnostics page for immediate troubleshooting.
+- Built for issue #129 — helps diagnose why auto-update fails on clean installs.
+
+---
+
 ## v0.46.1 (2026-02-14)
 
 **Set Home Location from Callsign**

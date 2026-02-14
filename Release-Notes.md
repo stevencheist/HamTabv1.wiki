@@ -4,6 +4,15 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.50.1 (2026-02-14)
+
+**Drag-to-snap grid spanning (shared)**
+
+- **Intuitive spanning** — Dragging a flex handle far enough to squeeze the adjacent cell below 40px now automatically triggers spanning (absorbs the cell). No more hidden double-click gesture for the common "drag to expand" use case.
+- Double-click still works for both spanning and unspanning.
+
+---
+
 ## v0.50.0 (2026-02-14)
 
 **Interactive grid assignment UI (shared)**

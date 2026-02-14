@@ -4,6 +4,16 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.46.3 (2026-02-14)
+
+**Fix systemd restart after auto-update (lanmode only)**
+
+- **Root cause of #129 found** — The auto-update itself works perfectly (download, extract, npm install, build all succeed). The bug was in the restart step: `install.sh` set systemd to `Restart=on-failure`, but the update exits with code 0 (clean exit), so systemd didn't restart the service. The server stayed down until manually restarted.
+- **Fix:** Changed `Restart=on-failure` to `Restart=always` in install.sh. Clean exits (update restarts) now trigger a systemd restart. `systemctl stop` still works normally.
+- **Existing installs** need a one-time manual fix: `sudo sed -i 's/Restart=on-failure/Restart=always/' /etc/systemd/system/hamtab.service && sudo systemctl daemon-reload`
+
+---
+
 ## v0.46.2 (2026-02-14)
 
 **Update Diagnostics Debug Page (lanmode only)**

@@ -4,6 +4,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.47.0 (2026-02-14)
+
+**Analog Clock Widget (shared)**
+
+- **New widget: Analog Clock** — SVG-based round analog clock showing local time with hour, minute, and second hands plus day/date display below center. A HamClock nostalgia feature for operators who like a traditional wall-clock in their shack dashboard.
+- **Sunrise/sunset arc** — When your location (QTH) is set, a golden arc on the clock face shows daylight hours, making gray line propagation windows visible at a glance.
+- **Theme-aware** — All clock colors (face, hands, numbers, accent) use CSS custom properties, so the clock looks great in all 8 themes.
+- **Responsive** — Clock scales proportionally within its widget. Works in both float and grid layout modes.
+- Enable via Config > Display > Analog Clock.
+
+---
+
 ## v0.46.3 (2026-02-14)
 
 **Fix systemd restart after auto-update (lanmode only)**

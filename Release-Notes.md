@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.49.1 (2026-02-14)
+
+**Span-aware slot enforcement (shared)**
+
+- Widget slot counter in config modal now reduces available slots by the number of spanned (absorbed) cells. Counter shows "(N spanned)" so users understand why fewer slots are available. "Reset Layout" restores full slot count.
+
+---
+
 ## v0.49.0 (2026-02-14)
 
 **Grid Widget Spanning (shared)**

@@ -4,11 +4,12 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
-## v0.46.0 (2026-02-14)
+## v0.46.1 (2026-02-14)
 
 **Set Home Location from Callsign**
 
 - **"Use Callsign" button** — New button in the Station config tab lets US operators auto-fill their lat/lon/grid from their FCC-registered address via callook.info. Enter your callsign and click "Use Callsign" to set your location without GPS or manual coordinates.
+- **Nominatim geocode fallback** — callook.info doesn't geocode all FCC addresses. When coordinates are missing but a city/state is available, the server geocodes via OpenStreetMap Nominatim as a best-effort fallback.
 - Non-US callsigns get a graceful "No location found" message (callook.info covers FCC data only).
 - Server `/api/callsign/:call` endpoint now returns `lat` and `lon` fields alongside the existing `grid`.
 

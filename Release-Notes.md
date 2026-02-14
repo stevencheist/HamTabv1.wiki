@@ -4,6 +4,21 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.48.0 (2026-02-14)
+
+**Clock Faces Library with Complications (shared)**
+
+- **6 clock face styles** — Choose from Classic, Minimal, Roman, Pilot, Railroad, and Digital Hybrid via the gear icon on the Analog Clock widget. Each face has a unique visual personality: Roman numerals, pilot-style luminous indices, railroad double-track rings, or a digital readout overlay.
+- **4 optional complications** — Watch-inspired sub-dials that embed live data directly on the clock face:
+  - **UTC 24h** (9 o'clock) — 24-hour sub-dial showing current UTC time
+  - **Solar SFI** (3 o'clock) — Arc gauge colored green/yellow/red with needle and numeric value
+  - **Stopwatch** (6 o'clock) — Mirrors the Stopwatch/Timer widget's elapsed time with green running indicator
+  - **Sunrise/Sunset** (12 o'clock) — Countdown to next sunrise or sunset with color-coded icon
+- **Config panel** — Gear icon opens a face picker with live thumbnails and complication checkboxes. Selections persist in localStorage.
+- **Data-driven architecture** — Faces are config objects consumed by a generic SVG builder; complications are independent modules that mount `<g>` groups into the clock SVG.
+
+---
+
 ## v0.47.0 (2026-02-14)
 
 **Analog Clock Widget (shared)**

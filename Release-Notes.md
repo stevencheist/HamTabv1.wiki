@@ -4,6 +4,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.49.0 (2026-02-14)
+
+**Grid Widget Spanning (shared)**
+
+- **Double-click flex handles to span widgets** — Double-click the resize handle between two widgets in a grid column or bar to make the top widget absorb the bottom one (or left absorbs right in horizontal bars). The spanning widget fills the combined space while the absorbed widget is hidden.
+- **Toggle back** — Double-click the same handle position again to release the absorbed widget and restore both to their original cells.
+- **Per-permutation persistence** — Span state is saved per grid layout permutation in localStorage. Switching permutations loads the correct spans for that layout.
+- **Reset clears spans** — "Reset Layout" clears all spans along with track sizes and widget assignments.
+- **Drag-to-swap aware** — Swapping widgets via drag automatically clears any spans on the involved cells to prevent layout conflicts.
+
+---
+
 ## v0.48.0 (2026-02-14)
 
 **Clock Faces Library with Complications (shared)**

@@ -34,6 +34,15 @@ All three overlays persist in localStorage and work alongside existing overlays 
 
 ---
 
+## v0.45.2 (2026-02-13)
+
+**Weather Radar Fixes**
+
+- **Fix radar endpoint** — the `/api/weather/radar` endpoint was calling `response.ok` and `response.json()` on the return value of `secureFetch`, which returns a raw string, not a Response object. Switched to `fetchJSON()` which is the project's standard JSON wrapper
+- **Fix CSP for radar tiles** — added `https://tilecache.rainviewer.com` to the Content-Security-Policy `img-src` directive so radar tile images can load in the browser
+
+---
+
 ## v0.44.3 (2026-02-12)
 
 **Weather Text Readability (closes #131)**

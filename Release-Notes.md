@@ -3,6 +3,19 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.5 (2026-02-15)
+
+**CTY (zoom-to-country) map center button (shared)**
+
+- **New CTY map center button** — 4th button alongside QTH/PM/DX in the map header. Zooms the map to fit your country's boundaries based on your QTH location.
+- **Static bounding box dataset** — ~250 country entries in an ES module. Instant lookup, works offline, no API calls.
+- **Smallest-area heuristic** — When multiple boxes contain your point (e.g. Vatican inside Italy), picks the smallest one.
+- **Sub-region splitting** — USA splits into contiguous 48, Alaska, and Hawaii. France uses metropolitan-only bounds. The heuristic auto-selects the correct sub-region.
+- **maxZoom: 10 cap** — Prevents over-zoom on tiny countries like Singapore, Monaco, or Vatican City.
+- **Antimeridian-aware** — Correctly handles countries spanning the date line (Fiji, Kiribati).
+- **No animation on initial load** — Uses `fitBounds` on page load, `flyToBounds` on button click.
+
+---
 ## v0.53.4 (2026-02-15)
 
 **D-RAP absorption overlay — data-driven rendering (shared)**

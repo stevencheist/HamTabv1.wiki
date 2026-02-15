@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.50.2 (2026-02-14)
+
+**Thanks tab (shared)**
+
+- Added **Thanks** tab to the config modal for recognizing community members who help improve HamTab through bug reports, testing, and feedback. Empty for now — names added as contributors opt in.
+
+---
+
 ## v0.50.1 (2026-02-14)
 
 **Drag-to-snap grid spanning (shared)**

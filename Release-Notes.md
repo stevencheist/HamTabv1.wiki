@@ -10,6 +10,7 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 - **Fullscreen map toggle** — The ⛶ button in the map widget header now appears on desktop, not just mobile/tablet. Click to expand the map to fill the entire viewport; click ✕ or press Escape to return to the grid layout.
 - **Icon toggle** — Button switches from ⛶ (expand) to ✕ (close) when fullscreen is active.
 - **Escape key** — Press Escape to exit fullscreen map, matching the Big Clock exit pattern.
+- **Desktop fix** — Neutralize progressive scaling `transform:scale()` and `overflow:hidden` on `.widget-area` when fullscreen is active, so `position:fixed` reaches the viewport correctly.
 
 ---
 ## v0.52.0 (2026-02-15)

@@ -3,6 +3,14 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.3 (2026-02-15)
+
+**Bug fixes (shared)**
+
+- **Snap-to-grid toggle now disables ALL snapping** — Previously, turning off "Snap to Grid" only disabled the grid-increment snap. Edge snapping (left/right/top/bottom) and center snapping still fired, causing widgets to stick to the left edge and screen center. Now disabling snap turns off all magnetic behavior. (Fixes #140)
+- **Propagation contour lines no longer clip mid-map** — MUF/foF2 contour lines from kc2g.com could stop rendering in the middle of the map. The Leaflet SVG renderer's viewport was not recalculated after the async data load. Now `invalidateSize()` is called after adding the propagation layer. (Fixes rendering issue in #138)
+
+---
 ## v0.53.2 (2026-02-15)
 
 **Named layout profiles with header dropdown (shared)**

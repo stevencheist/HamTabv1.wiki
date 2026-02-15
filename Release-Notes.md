@@ -3,6 +3,30 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.52.0 (2026-02-15)
+
+**Cloud cover map overlay + OWM API key support (shared)**
+
+- **Cloud cover overlay** — New toggleable map overlay showing real-time cloud cover from OpenWeatherMap. Uses server-side tile proxy (`/api/weather/clouds/:z/:x/:y`) with DNS pinning, SSRF prevention, and 30-minute caching. Toggle via Map Overlays config panel.
+- **OpenWeatherMap API key** — Added API key input to Config > Services tab with link to request a free key (1000 req/day). Key saved to localStorage and server `.env` (lanmode) for cloud cover and future OWM-powered features.
+- **OWM env whitelist** — Added `OWM_API_KEY` to the `/api/config/env` POST whitelist so the key persists across server restarts.
+
+---
+## v0.51.6 (2026-02-15)
+
+**Add OpenWeatherMap API key input to Services config tab (shared)**
+
+- Added OWM API key field to Config > Services alongside existing Weather Underground and N2YO keys. Includes "Get a free API key" link. Persists to localStorage and server `.env`.
+
+---
+## v0.51.5 (2026-02-15)
+
+**Mobile map controls: larger touch targets + repositioned zoom (shared)**
+
+- Zoom buttons enlarged from 36px to 44px for thumb-friendly touch targets on mobile.
+- Zoom control moves to bottom-right on mobile viewports (below the breakpoint), keeping it out of the way of the header and tab bar.
+
+---
 ## v0.51.4 (2026-02-15)
 
 **Update Discord invite link (shared)**

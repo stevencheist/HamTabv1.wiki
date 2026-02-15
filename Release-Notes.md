@@ -3,6 +3,19 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.2 (2026-02-15)
+
+**Named layout profiles with header dropdown (shared)**
+
+- **Layout dropdown** — New "Layouts" button in the header bar opens a dropdown menu for quick access to saved layout profiles.
+- **Save/Load/Delete** — Save your current layout (widget positions, visibility, grid/float mode, grid config) under a custom name. Load any saved profile with one click. Delete profiles you no longer need.
+- **Max 20 profiles** — Cap prevents localStorage bloat.
+- **Config modal integration** — Full layout list with inline save/load/delete in the Config > Display tab, replacing the old "Save as My Default" / "Reset to App Default" buttons.
+- **Mobile support** — "Layouts" item added to the hamburger menu drawer.
+- **Auto-migration** — Existing "My Default" layout (hamtab_widgets_user) automatically migrates to the new named system on first load.
+- **Theme support** — Dropdown styled for Default, LCARS, and Terminal themes.
+
+---
 ## v0.52.1 (2026-02-15)
 
 **Fullscreen map mode for all screen sizes (shared)**

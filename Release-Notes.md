@@ -3,6 +3,15 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.52.1 (2026-02-15)
+
+**Fullscreen map mode for all screen sizes (shared)**
+
+- **Fullscreen map toggle** — The ⛶ button in the map widget header now appears on desktop, not just mobile/tablet. Click to expand the map to fill the entire viewport; click ✕ or press Escape to return to the grid layout.
+- **Icon toggle** — Button switches from ⛶ (expand) to ✕ (close) when fullscreen is active.
+- **Escape key** — Press Escape to exit fullscreen map, matching the Big Clock exit pattern.
+
+---
 ## v0.52.0 (2026-02-15)
 
 **Cloud cover map overlay + OWM API key support (shared)**

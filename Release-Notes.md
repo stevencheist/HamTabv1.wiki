@@ -3,6 +3,14 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.51.2 (2026-02-15)
+
+**Fix update-debug.html CSP block (lanmode)**
+
+- **Diagnostics page actually works now** — The page was completely broken due to Helmet's Content Security Policy blocking inline scripts (`script-src 'self'`). The page loaded but JavaScript never executed, showing "Running diagnostics..." forever. Extracted all inline JS to an external file (`update-debug.js`) so it passes CSP. This was the actual root cause of the hanging reported by KE9END.
+
+---
+
 ## v0.51.1 (2026-02-15)
 
 **Fix update-debug.html hang, intermittent update restart failure, and poll UX (lanmode)**

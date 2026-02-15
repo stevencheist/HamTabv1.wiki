@@ -4,6 +4,14 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.50.3 (2026-02-14)
+
+**Fix NWS API 404 spam for non-US coordinates (shared)**
+
+- NWS weather conditions and alerts were being requested for DX spots worldwide (Russia, China, Australia, etc.), causing 404 errors with retries. Added US bounding box check (`isNwsCoverage()`) at three layers: client spot detail, client weather polling, and server endpoints. Eliminates all wasted requests for non-US coordinates.
+
+---
+
 ## v0.50.2 (2026-02-14)
 
 **Thanks tab (shared)**

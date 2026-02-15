@@ -3,6 +3,17 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.4 (2026-02-15)
+
+**D-RAP absorption overlay — data-driven rendering (shared)**
+
+- **Replaced static NOAA image overlay** with a data-driven canvas heatmap rendered from SWPC's `drap_global_frequencies.txt` text grid. The old overlay displayed NOAA's pre-rendered image which included baked-in legends, titles, and misaligned coastlines.
+- **New `/api/drap/data` server endpoint** — Proxies and parses the NOAA text grid into structured JSON (latitude/longitude grid of highest-frequency-affected values in MHz). 5-minute server-side cache.
+- **Dynamic color scaling** — Adapts to actual absorption levels so even quiet solar conditions (1–2 MHz) produce visible colors. Uses `Math.max(maxVal, 5)` as the scale ceiling.
+- **Heatmap color gradient** — Purple → blue → cyan → green → yellow → red, with transparent zero values. Matches the VOACAP overlay rendering approach.
+- **15-minute auto-refresh** — Matches SWPC's D-RAP update cadence.
+
+---
 ## v0.53.3 (2026-02-15)
 
 **Bug fixes (shared)**

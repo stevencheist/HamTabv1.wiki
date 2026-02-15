@@ -3,6 +3,13 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.51.4 (2026-02-15)
+
+**Update Discord invite link (shared)**
+
+- Old Discord invite link expired after switching the server to application-based joining. Updated all references across the app (header button, mobile menu, feedback modal) and documentation (README, CONTRIBUTING, SUPPORT, user guide).
+
+---
 ## v0.51.3 (2026-02-15)
 
 **Fix D-RAP and propagation image proxy (shared)**

@@ -44,6 +44,18 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 - Old Discord invite link expired after switching the server to application-based joining. Updated all references across the app (header button, mobile menu, feedback modal) and documentation (README, CONTRIBUTING, SUPPORT, user guide).
 
 ---
+## v0.53.1 (2026-02-15)
+
+**Snap-to-grid and allow-overlap for free-float layout (shared)**
+
+- **Snap-to-grid** — Widget positions and sizes now snap to a 20px grid in free-float mode, making manual alignment easy without switching to grid mode. Subtle grid lines appear while dragging.
+- **Allow overlapping** — New toggle disables automatic widget push-apart behavior. Widgets stay exactly where placed instead of getting shoved around.
+- Both options in Layout Mode section of config modal, visible when Free Float is selected. Defaults preserve existing behavior (snap on, overlap resolution on).
+
+Addresses free-float usability feedback from KE9END in [#129](https://github.com/stevencheist/HamTabv1/issues/129).
+
+---
+
 ## v0.51.3 (2026-02-15)
 
 **Fix D-RAP and propagation image proxy (shared)**

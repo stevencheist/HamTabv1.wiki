@@ -4,6 +4,17 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 
 ---
 
+## v0.51.0 (2026-02-15)
+
+**Mobile tab navigation, active-filter indicator, D-RAP fix (shared)**
+
+- **Mobile tab bar** — Dynamic per-widget tabs replace the old stacked layout on phones and tablets. Each visible widget gets its own tab with a secondary widget picker for split-view. Filters always pinned at top.
+- **Mobile breakpoint raised to 1199px** — All iPads in landscape now get the mobile tab layout instead of a cramped desktop view.
+- **Active-filter indicator** — Red badge on the Filters tab and highlighted Clear All button when filters are active, so you always know filtering is on.
+- **D-RAP overlay fix** — NOAA SWPC restructured their image directory; updated URL to restore the D-RAP absorption overlay.
+
+---
+
 ## v0.50.3 (2026-02-14)
 
 **Fix NWS API 404 spam for non-US coordinates (shared)**

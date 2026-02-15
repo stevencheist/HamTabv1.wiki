@@ -3,6 +3,18 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.51.1 (2026-02-15)
+
+**Fix update-debug.html hang, intermittent update restart failure, and poll UX (lanmode)**
+
+- **Diagnostics page timeout** — Added 90-second client-side timeout to update-debug.html. Previously the page would spin forever if any diagnostic check hung; now shows a clear timeout message with a Re-run option.
+- **esbuild check fix** — Replaced `npx esbuild --version` (which can hang indefinitely on some systems) with a direct Node.js require that returns instantly.
+- **Update restart safety reset** — Added a 5-minute fallback that resets the `updateInProgress` flag if `process.exit` stalls. Previously, a slow restart would block subsequent update attempts with a 409 error — this is what caused the "needed 3 tries" issue reported by KE9END.
+- **Poll failure UX** — When the server doesn't come back after an update, the UI now shows a "Restart manually" link instead of a dead-end "Server did not come back" message. Also resets the update state so the user can retry without refreshing.
+
+Reported by KE9END in [#129](https://github.com/stevencheist/HamTabv1/issues/129).
+
+---
 
 ## v0.51.0 (2026-02-15)
 

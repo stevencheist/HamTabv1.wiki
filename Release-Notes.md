@@ -3,6 +3,14 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.51.3 (2026-02-15)
+
+**Fix D-RAP and propagation image proxy (shared)**
+
+- Both the D-RAP and propagation image endpoints called `secureFetch()` (returns a string) but treated the result as a browser `fetch()` Response (`.ok`, `.status`, `.arrayBuffer()`). Every request failed with "HTTP undefined". Fixed on lanmode using `secureFetchBinary()`, and on main/hostedmode using the `https.get` + pipe pattern matching other image endpoints.
+
+---
+
 ## v0.51.2 (2026-02-15)
 
 **Fix update-debug.html CSP block (lanmode)**

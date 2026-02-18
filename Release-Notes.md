@@ -3,6 +3,17 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.6 (2026-02-17)
+
+**Fullscreen map widget overlay + free-float layout fix (shared)**
+
+- **Widgets on fullscreen map (#141)** — When the map goes fullscreen, all other visible widgets now float on top with semi-transparent backgrounds (`color-mix` at 82% opacity) and a subtle backdrop blur. Works across all 8 themes without new CSS variables.
+- **Widget toggle button** — A new **W** button appears in the map header during fullscreen mode. Click to hide all widgets for an unobstructed map view, click again to bring them back. Preference saved to localStorage.
+- **Free-float layout save fix (#142)** — `redistributeRightColumn()` was forcefully repositioning 14 right-column widgets every time visibility was applied, overwriting user-saved custom positions. Added a `customLayout` guard flag that's set when saved positions exist on load, when a named layout is restored, or when the user drags/resizes any widget. The function now returns early in all these cases, preserving custom layouts.
+- **Reset path** — "Clear Layout" in Config properly resets to the default column layout and re-enables redistribution.
+- **#138 closed** — Fullscreen map shrink bug confirmed fixed in v53.1/v53.3.
+
+---
 ## v0.53.5 (2026-02-15)
 
 **CTY (zoom-to-country) map center button (shared)**

@@ -3,7 +3,7 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
-## v0.53.6 (2026-02-17)
+## v0.53.7 (2026-02-17)
 
 **Fullscreen map widget overlay + free-float layout fix (shared)**
 

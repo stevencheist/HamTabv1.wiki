@@ -3,6 +3,14 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.53.8 (2026-02-18)
+
+**VOACAP client-side retry on transient errors (shared)**
+
+- **Auto-retry on server error** — When the VOACAP fetch returns HTTP 500 or a network error (e.g. container cold start), the client now retries up to 3 times at 30-second intervals instead of silently falling back to the simplified model.
+- Retry counter resets on success; pending retries cancel when the user changes parameters or a new fetch starts.
+
+---
 ## v0.53.7 (2026-02-17)
 
 **Fullscreen map widget overlay + free-float layout fix (shared)**

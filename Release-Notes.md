@@ -149,6 +149,17 @@ Reported by KE9END in [#129](https://github.com/stevencheist/HamTabv1/issues/129
 
 ---
 
+## v0.54.0 (2026-02-19)
+
+**Config export/import and LAN sync (shared + lanmode)**
+
+- **Config Export/Import** — New "Data" tab in settings modal. Export all settings as a compressed text code (pako deflate → base64), paste into another browser to transfer your config. Excludes device-specific keys (GPS, API keys, migration flags).
+- **LAN Config Sync** — (Lanmode) Automatically sync settings across all browsers on your local network. Enable via Config → Data → "Sync across devices". Server stores per-callsign config in `data/configs/`. Last-write-wins conflict resolution.
+- **Docker data volume** — New `hamtab-data` named volume persists sync data across container restarts.
+- **New dependency** — `pako` (deflate/inflate compression, ~25KB bundled).
+
+---
+
 ## v0.51.0 (2026-02-15)
 
 **Mobile tab navigation, active-filter indicator, D-RAP fix (shared)**

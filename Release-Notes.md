@@ -3,6 +3,18 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.57.0 (2026-03-01)
+
+**WSPR Propagation Data (shared)**
+
+- **WSPR source tab** — New tab in the On the Air widget showing real-time weak signal beacon reports from [wspr.live](https://wspr.live/). WSPR beacons transmit every 2 minutes on designated HF frequencies; receiving stations report SNR, power, and distance — the gold standard for automated propagation measurement.
+- **Columns** — TX Call, Freq, Band, RX Call, SNR, Power, Distance (km), Time, Age.
+- **Map markers** — Transmitter locations shown on the map with popup details including receiver callsign, SNR, power, and path distance.
+- **Filters** — Band, distance, and age filters available.
+- **Server cache** — 5-minute cache with ClickHouse SQL queries, well within wspr.live's 20 req/min rate limit.
+- **Use case** — Compare what VOACAP predicts against what's actually getting through. See which bands are open right now without transmitting.
+
+---
 ## v0.53.8 (2026-02-18)
 
 **VOACAP client-side retry on transient errors (shared)**

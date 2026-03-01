@@ -3,6 +3,14 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.58.1 (2026-03-01)
+
+**Performance: Incremental spot table age updates (shared)**
+
+- **Incremental age patching** — The spot table age column now updates in place every 30 seconds instead of rebuilding the entire table. Eliminates O(n log n) sort + full DOM rebuild for what was a text-only change, reducing CPU and GC pressure on every tick.
+- **Roadmap cleanup** — Consolidated duplicate items, added Performance & Rendering section with incremental rendering initiative.
+
+---
 ## v0.58.0 (2026-03-01)
 
 **WSPR QTH-Relative Propagation Heatmap (shared)**

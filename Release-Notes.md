@@ -3,6 +3,18 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.58.0 (2026-03-01)
+
+**WSPR QTH-Relative Propagation Heatmap (shared)**
+
+- **WSPR heatmap overlay** — New canvas-based map overlay that uses real WSPR beacon data to show measured propagation from your location. Filters spots where the TX or RX station is near your QTH and paints the distant end colored by SNR (-30 to +10 dB, red→green gradient). Enable via gear menu → Map Overlays → "WSPR Heatmap (measured)".
+- **Three scope modes** — QTH (500km radius around your location), CTY (stations within your country bounds), World (all WSPR spots, maximum data density).
+- **Band selector** — 160m through 2m. Independent of the VOACAP propagation heatmap — both can be active simultaneously with stacked legends.
+- **Live updates** — Auto-refreshes when new WSPR data arrives, debounced re-render on map pan/zoom.
+- **WSPR query limit** — Doubled from 500 to 1000 spots for better heatmap coverage.
+- **Roadmap update** — Added 10 planned items from comprehensive codebase analysis: Band Opportunity Score, centralized fetch scheduler, SSE feed channel, Alert Center, accessibility pass, widget rendering optimization, visual density modes, server decomposition, state schema versioning, and security hardening.
+
+---
 ## v0.57.0 (2026-03-01)
 
 **WSPR Propagation Data (shared)**

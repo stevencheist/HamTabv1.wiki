@@ -3,6 +3,19 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.61.0 (2026-03-04)
+
+**KiwiSDR online SDR integration — RX-only receiver as On-Air Rig source (shared)**
+
+- **KiwiSDR support** — The On-Air Rig widget can now connect to remote KiwiSDR receivers via WebSocket. Select "KiwiSDR (Online RX)" from the dropdown, enter the server address (e.g. `sdr.example.com:8073`), and Connect. Useful for monitoring a band without a physical radio, or as a second receiver.
+- **Cached-state transport** — New `KiwiSdrSocketTransport` maintains frequency, mode, and S-meter state from the KiwiSDR WebSocket stream. RigManager polls cached state instantly — no protocol changes to the existing pipeline.
+- **RX ONLY mode** — When connected to a KiwiSDR, an "RX ONLY" cyan badge appears in the widget header. TX indicator is forced to RX, and SWR/power/slider controls are hidden (no transmit capability).
+- **Server name display** — Status line shows the KiwiSDR server identity (e.g. "KiwiSDR: W3ADO").
+- **SDR URL persistence** — Last-used KiwiSDR address saved to localStorage and restored on reload.
+- **CSP update** — Content Security Policy now allows `ws:` and `wss:` connections for external WebSocket servers.
+- **Known limitation** — Most public KiwiSDRs use `ws://` (unencrypted), which HTTPS pages block (mixed content). Works in lanmode; hostedmode will need a server-side WS proxy in a future release.
+
+---
 ## v0.60.0 (2026-03-03)
 
 **Promote On-Air Rig to production: audio scope, CAT fixes, band buttons, radio config (shared)**

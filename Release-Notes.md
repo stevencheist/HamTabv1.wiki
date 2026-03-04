@@ -3,6 +3,54 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.60.0 (2026-03-03)
+
+**Promote On-Air Rig to production: audio scope, CAT fixes, band buttons, radio config (shared)**
+
+### On-Air Rig Widget
+- **Radio tab visible** — The Radio tab in Config is no longer hidden. Users can now configure radio connection settings, serial parameters, and demo mode directly from the config modal.
+- **Auto-Detect Radio** — New button in Radio config that probes the serial port to identify the connected radio. Populates protocol family, model preset, and serial settings automatically. Sets port mode to manual so Connect reuses the authorized port.
+- **Band quick-tune buttons** — Compact pill buttons (160m–6m) between the LCD display and S-meter. Click any band to tune to the calling frequency appropriate for your current mode (SSB→phone zone, CW→CW zone, DATA→FT8 frequency). Active band highlights with cyan glow; shifts to red during TX. Buttons are always visible as a band reference, but clicks are no-op when disconnected.
+- **Widget help text** — The On-Air Rig now has a full help popup (?) covering connecting your radio, frequency/mode display, S-meter, SWR/power, audio scope, and demo mode.
+
+### AF Audio Scope
+- **Audio-frequency spectrum and waterfall** — When enabled in Config, captures USB audio from the radio via the Web Audio API and displays a real-time FFT spectrum (0–4 kHz) and scrolling waterfall. Shows decoded audio content (voice, CW tones, FT8 signals) — not RF bandwidth.
+- **Audio device selector** — Config section lists available audio inputs with a refresh button. Device labels are initially hidden by browsers; a "Allow" button triggers a brief `getUserMedia` call to unlock labels.
+- **Sample rate selector** — 44.1 kHz, 48 kHz, or 96 kHz to match your radio's USB audio output.
+- **AF-mode frequency labels** — Spectrum axis shows 0 Hz – 4.0k Hz instead of RF MHz labels when in AF scope mode.
+
+### CAT Transport Improvements
+- **Yaesu set-command handling** — Set commands (setFrequency, setMode, setPTT) are now write-only with no response wait, fixing stalled command queues on Yaesu NewCAT radios.
+- **TX-only meter polling** — SWR and power meter reads only execute during TX. Yaesu RM commands return nothing in RX mode, previously causing 2-second timeouts that stalled the queue.
+- **Shorter meter timeouts** — Meter reads use a 500ms timeout instead of 2000ms to prevent queue stalls on missed responses.
+- **USB serial settle delays** — 500ms delay after port open and 200ms after init flush, giving FTDI/CP210x adapters time to stabilize before accepting commands.
+- **Smart-detect timing** — Increased inter-probe delay from 100ms to 300ms for more reliable port close→reopen cycles. Added debug logging for probe results.
+
+### Radio Config UI
+- **USB serial chip identification** — Port list now shows friendly chip names (FTDI FT232R, CP2102, CH340, etc.) instead of raw VID:PID hex. Dual-port chips (CP2105) label Enhanced (CAT) vs Standard (Audio).
+- **Port hint text** — Explains that browser port numbers may not match system COM numbers, with guidance for identifying ports on Windows and Linux.
+- **Config reset** — Switching protocol family back to auto-detect resets all serial settings and control parameters to defaults.
+
+### Layout & Onboarding
+- **Default grid layout updated** — New users get the `2T-3L-3R-2B` permutation with On-Air Rig spanning all 3 left-column rows (L1–L3). VOACAP moved to top row, Stopwatch and DEDX to bottom.
+- **Default spans** — `GRID_DEFAULT_SPANS` config ensures On-Air Rig gets a 3-row span on fresh installs and "Reset to Default."
+- **New widget notification** — Returning users see a popup listing any widgets added since their last visit, with a link to enable them in Settings → Widgets.
+
+### Scope Canvas Fix
+- **Parent-width resize** — Spectrum and waterfall canvases now derive width from their parent container instead of their own `getBoundingClientRect()`, fixing a CSS `width:100%` fight that could cause incorrect canvas dimensions.
+
+---
+## v0.59.0 (2026-03-02)
+
+**Cross-tab communication scaffolding (shared)**
+
+- **Cross-tab leader election** — When multiple HamTab tabs are open, one tab is automatically elected leader using a localStorage heartbeat. The leader handles API polling; follower tabs receive data via BroadcastChannel, preventing duplicate API calls and rate limit issues.
+- **Cross-tab spot selection sync** — Selecting a spot in any tab broadcasts it to all other tabs, keeping the DX Detail widget and map selection in sync across windows.
+- **Spot sanitization** — `sanitizeSpot()` validates incoming cross-tab spot objects to prevent malformed data from crashing follower tabs.
+- **App initialization guard** — Cross-tab remote spot selection is gated behind `appInitialized` to prevent errors from messages arriving before the UI is ready.
+- **Capability-based feature visibility** — On-Air Rig widget hides SWR and power displays when the connected radio doesn't report those capabilities, preventing empty "SWR ---" labels on radios without built-in meters.
+
+---
 ## v0.58.1 (2026-03-01)
 
 **Performance: Incremental spot table age updates (shared)**

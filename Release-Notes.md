@@ -3,6 +3,52 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.63.3 (2026-03-07)
+
+**Add remote power off button to On-Air Rig widget (shared)**
+
+- **Power off button** — New ⏻ button in the On-Air Rig connect row sends the CAT power-off command to the radio (Yaesu `PS0;`, Kenwood `PS0;`, Elecraft `PS0;`, Icom CI-V `0x18 0x00`). Requires confirmation dialog to prevent accidental presses. Auto-disconnects CAT after sending.
+- **Capability-gated visibility** — Button only appears when connected to a real radio with `power_off` capability. Hidden for demo mode and KiwiSDR.
+
+---
+## v0.63.2 (2026-03-07)
+
+**Add VFO A↔B swap button and normalize POTA frequency format (shared)**
+
+- **VFO A↔B swap** — New ⇅ button in the VFO B row exchanges VFO A and B on the radio. Supported across all four CAT drivers: Yaesu (`SV;`), Kenwood (`VV;`), Elecraft (`SWT11;`), and Icom CI-V (cmd `0x07` sub `0xB0`). Button only visible when the radio supports VFO swap.
+- **`vfo_swap` capability** — Added to all four drivers' capability lists so the UI can auto-show the swap button.
+- **POTA frequency normalization** — POTA API returns frequency in kHz (e.g., "14044.0") while all other spot sources normalize to MHz (e.g., "14.074"). Server-side conversion now ensures consistent formatting across all tabs.
+
+---
+## v0.63.1 (2026-03-07)
+
+**Fix VFO B polling, SWR display noise, and TCI error messaging (shared)**
+
+- **VFO B polling** — Added `getFrequencyB` to `pollCommands()` in Yaesu, Kenwood, Elecraft, and TCI drivers. VFO B frequency was already parsed but never requested during the poll cycle.
+- **VFO B display row** — New secondary frequency row in the On-Air Rig widget showing VFO B when the radio provides it.
+- **SWR display fix** — SWR meter now only displays during active TX (`state.ptt === true`). Previously showed erratic readings (1:1 ↔ 25:1) during TX→RX transitions due to stale/noise meter values. Values above 20:1 are filtered as noise.
+- **TCI mixed content error** — When TCI connection fails from an HTTPS page to a non-loopback host, the status now shows a specific "ws:// blocked from HTTPS" message instead of a generic failure.
+- **TCI host:port in errors** — Connection failure messages now include the configured host and port for easier troubleshooting.
+
+---
+## v0.63.0 (2026-03-05)
+
+**KiwiSDR audio playback and S-meter calibration fix (shared)**
+
+- **KiwiSDR audio** — Added `KiwiAudioPlayer` with IMA ADPCM decoding and `AudioWorkletNode` playback. Live audio streams from remote KiwiSDR receivers with mute/unmute toggle button.
+- **S-meter offset fix** — Corrected KiwiSDR S-meter raw value offset that was reading ~2 S-units low.
+- **HTTPS guard** — KiwiSDR option hidden from profile dropdown on HTTPS pages since most KiwiSDRs use `ws://` (mixed content blocked).
+
+---
+## v0.62.0 (2026-03-05)
+
+**Accessibility features and TCI WebSocket protocol support (shared)**
+
+- **Accessibility** — Added toggleable accessibility features: focus-visible outlines, reduced motion support, high contrast mode, and screen reader hints. ARIA roles and labels are always-on regardless of toggle state.
+- **TCI protocol** — Added ExpertSDR TCI (Transceiver Control Interface) WebSocket transport for SunSDR2 DX, MB1, and QRP radios. Network-based connection — no serial port needed.
+- **Theme-aware CSS** — Migrated On-Air Rig widget from hardcoded colors to CSS custom properties for proper theme support across all 8 themes.
+
+---
 ## v0.61.0 (2026-03-04)
 
 **KiwiSDR online SDR integration — RX-only receiver as On-Air Rig source (shared)**

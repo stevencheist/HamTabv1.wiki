@@ -3,6 +3,15 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.64.0 (2026-03-08)
+
+**Hidden-tab timer governance and modal listener leak fix (shared)**
+
+- **Timer governance** — Nine global intervals (clocks, spot ages, gray line, satellites, live spots, VOACAP, beacons, auto-refresh countdown) now pause when the browser tab is hidden. Reduces CPU, network, and battery usage when HamTab is backgrounded.
+- **Catch-up on return** — When the tab returns to foreground, visual state (clocks, spot ages, gray line, sun marker, beacons, VOACAP matrix) refreshes immediately so the UI is never stale.
+- **Modal listener leak fix** — `showNewWidgetPopup()` previously accumulated duplicate click/keydown handlers each time it was invoked. Now uses a guard flag to register listeners only once.
+
+---
 ## v0.63.3 (2026-03-07)
 
 **Add remote power off button to On-Air Rig widget (shared)**

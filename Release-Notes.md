@@ -3,6 +3,17 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.65.0 — Performance: Map Dedup, Rig DOM Caching, Cross-Tab Fetch Leadership
+**2026-03-08**
+
+- **Map redraw dedup** — Unified `zoomend`/`moveend` into a single debounced handler with view-state memoization. Eliminates duplicate overlay redraws when Leaflet fires both events on zoom.
+- **DRAP overlay memory** — Switched propagation overlay from base64 `toDataURL` to `canvas.toBlob()` + object URLs for lower memory pressure.
+- **Rig widget DOM caching** — Cached 25+ DOM element references and added diff-based rendering. S-meter visual updates throttled to `requestAnimationFrame`. Band buttons only update when band changes.
+- **Cross-tab fetch leadership** — Follower tabs now skip periodic network fetches (satellites, live spots, VOACAP, auto-refresh). Only the leader/solo tab fetches, reducing duplicate API calls when multiple tabs are open.
+
+Implements CODEX-016 items #2, #3, #5.
+
+---
 ## v0.64.0 (2026-03-08)
 
 **Hidden-tab timer governance and modal listener leak fix (shared)**

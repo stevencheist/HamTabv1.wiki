@@ -11,7 +11,7 @@ Changelog for HamTab, organized by version. Each release on the `lanmode` branch
 - **Rig widget DOM caching** — Cached 25+ DOM element references and added diff-based rendering. S-meter visual updates throttled to `requestAnimationFrame`. Band buttons only update when band changes.
 - **Cross-tab fetch leadership** — Follower tabs now skip periodic network fetches (satellites, live spots, VOACAP, auto-refresh). Only the leader/solo tab fetches, reducing duplicate API calls when multiple tabs are open.
 
-Implements CODEX-016 items #2, #3, #5.
+Implements planned performance optimization items.
 
 ---
 ## v0.64.0 (2026-03-08)
@@ -902,7 +902,7 @@ Performance and cost optimization that reduces Cloudflare Worker invocations and
 - Add `<noscript>` fallback content for search engine crawlers
 - Add robots.txt, sitemap.xml, manifest.json (hostedmode)
 - Optimize package.json keywords and README for GitHub search
-- Add SEO asset checklist to CLAUDE.md
+- Add SEO asset checklist to development docs
 
 ---
 

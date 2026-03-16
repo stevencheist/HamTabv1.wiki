@@ -3,6 +3,102 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.68.7–v0.68.8 — POTA Hunter: Confirm QSO, Spot Reporter, Compact DX Detail
+**2026-03-10**
+
+- **Confirm QSO button** — Marks a callsign as worked in the DX Detail widget (24-hour TTL, persisted in localStorage). Works counter visible in widget header.
+- **Spot reporter** — "Spot" button opens a form to report a park activation to the POTA network.
+- **Compact DX Detail layout** — Redesigned for density; POTA Hunter buttons more visually prominent.
+- **Feature-flagged** — POTA Hunter gated to `dev:KG5DPV` tier during development.
+
+---
+## v0.68.5–v0.68.6 — PSKReporter Rate Stability and Documentation
+**2026-03-08**
+
+- **Split rate budgets** — Spot and heard endpoints now have independent token buckets, preventing one from starving the other.
+- **Circuit breaker** — After 5 consecutive failures, stops requests for a 30-second cooldown and serves stale cached data.
+- **Jitter/stagger** — Randomized request timing prevents thundering herd on reconnect.
+- **Popup/modal user guide** — Complete documentation of all popups and modals added to the user guide.
+
+---
+## v0.68.3–v0.68.4 — Feature Flag System
+**2026-03-08**
+
+- **Three-tier visibility** — New feature flag system with `dev` (single developer), `test` (both devs), and `release` (everyone) tiers.
+- **`isFeatureVisible()` API** — UI elements can gate themselves behind a visibility tier. Internal developer tool — not user-facing.
+- **Docs cleanup** — Removed stale scope-testing comments and corrected documentation accuracy.
+
+---
+## v0.68.0–v0.68.2 — Radio Profiles, Callsign-Gated Presets, SSB POTA Preset
+**2026-03-08**
+
+- **Radio profile save/restore** — Save named profiles of radio settings (frequency, mode, power, filters, AGC, preamp, EX menu settings). Restore by name — sends all settings back via CAT. Profiles stored per radio model in localStorage.
+- **Callsign-gated presets** — Developer-gated preset profiles for specific radio models. FT-DX10 SSB Ragchew preset: Processor OFF, 200–2800 Hz TX BPF, low mic gain, AGC MID.
+- **SSB POTA preset** — Added alongside SSB Ragchew. FT-891 SSB Ragchew preset also added.
+- **Preset tooltips** — Now show full setting descriptions explaining what each value does.
+- **Digital options hidden** — Digital setup options hidden until explicitly enabled via toggle.
+
+---
+## v0.67.2 — Sync Propagation Overlays to Rig Band
+**2026-03-08**
+
+- **Auto-sync on band change** — When rig frequency crosses a band boundary, automatically updates the propagation heatmap band selector, WSPR heatmap band selector, and VOACAP overlay band. Enables "see what's propagating on my current band" as you tune.
+
+---
+## v0.67.1 — CAT Diagnostics Panel
+**2026-03-08**
+
+- **Real-time command trace bus** — Shows every CAT command and response as it happens.
+- **Live counters** — Commands sent, responses received, errors, timeouts, retries.
+- **Connection summary** — State, model, protocol, baud rate, port at a glance.
+- **Debug bundle export** — Export full diagnostic snapshot as JSON for bug reports.
+- **Wrench icon** — Accessible via wrench icon in the On-Air Rig title bar.
+
+---
+## v0.67.0 — PSKReporter MQTT Real-Time Feed
+**2026-03-08**
+
+- **MQTT subscription** — Real-time spot stream from `mqtt.pskreporter.info` replaces periodic HTTP polling for Live Spots.
+- **Per-callsign accumulation** — Up to 500 spots per callsign with 1-hour TTL.
+- **Automatic HTTP fallback** — Falls back to polling when MQTT is unavailable.
+- **Stale subscription cleanup** — 5-minute interval prunes inactive subscriptions.
+
+---
+## v0.66.6–v0.66.7 — PSKReporter Request Governor
+**2026-03-08**
+
+- **Token bucket rate limiting** — 4 req/60s for spot queries, 6 req/60s for heard queries.
+- **Request dedup** — Collapses identical in-flight requests into a single network call.
+- **Stale-while-revalidate** — Serves cached data immediately while fetching fresh in the background.
+- **Scope bug fix** — Fixed stale fallback not serving cached data correctly; removed unnecessary `_t` cache-busting query params.
+
+---
+## v0.66.5 — Persist Digital Restore Snapshot Across Reconnect
+**2026-03-08**
+
+- **Snapshot persistence** — Digital setup snapshot survives USB disconnections so you can still restore SSB settings after reconnecting the radio.
+
+---
+## v0.66.3 — Error Isolation for Widget Init and Store Subscribers
+**2026-03-08**
+
+- **Try/catch isolation** — Widget initialization and store subscriber callbacks wrapped in try/catch. Prevents one broken widget from crashing the entire application.
+
+---
+## v0.66.2 — Fix Crash in Digital Setup
+**2026-03-08**
+
+- **Store API fix** — Corrected `store.getState()` to `store.get()` in digital setup, fixing a crash on widget load.
+
+---
+## v0.66.0–v0.66.1 — Digital Setup Assistant and Band/Mode Selectors
+**2026-03-08**
+
+- **Digital Setup Assistant** — Automatically configures Yaesu FT-DX series radios for FT8/FT4 via EX commands (DATA MOD SOURCE, REAR SELECT, VOX SELECT, VOX GAIN). Snapshots current rig state before setup; restore button returns all settings to pre-digital state. Toggle in On-Air Rig widget.
+- **Band/mode selectors** — Dropdown selectors for band and mode in the On-Air Rig widget. Band buttons tune based on current mode (SSB/CW/DATA).
+- **Click-to-tune frequency entry** — Manual frequency entry field for direct tuning.
+
+---
 ## v0.65.0 — Performance: Map Dedup, Rig DOM Caching, Cross-Tab Fetch Leadership
 **2026-03-08**
 

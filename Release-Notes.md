@@ -3,6 +3,16 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.68.9 — Heatmap Memory Optimization (CODEX-016 Complete)
+**2026-03-16**
+
+- **REL heatmap** — Switched from `toDataURL()` to `toBlob()` + `URL.createObjectURL()`. Eliminates ~1.2MB base64 string allocation per render.
+- **WSPR heatmap** — Same conversion. Together with REL, eliminates ~2.4MB of base64 strings per double-heatmap render cycle.
+- **Object URL cleanup** — Old blob URLs are revoked in `clearHeatmap()` and `clearWsprHeatmap()` to prevent memory leaks.
+
+Completes all 5 items in CODEX-016 (efficiency review). Matches the pattern already used by the DRAP overlay since v0.65.0.
+
+---
 ## v0.68.7–v0.68.8 — POTA Hunter: Confirm QSO, Spot Reporter, Compact DX Detail
 **2026-03-10**
 

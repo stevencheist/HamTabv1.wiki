@@ -3,6 +3,31 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.70.0 — Band Opportunity Score + DX Cluster TCP/RBN Live Feeds
+**2026-03-16**
+
+Two new features, both feature-flagged to `dev:KG5DPV` for initial development and testing.
+
+### Band Opportunity Score Widget (v0.69.0)
+- **New widget** — Answers "what band should I be on right now?" with a 0–100 composite score per band
+- **Three-component scoring** — Propagation reliability (50% weight), PSK/WSPR activity density (30%), and space weather bonus/penalty (20%)
+- **Top 3 badges** — Gold #1, #2, #3 indicators on the best bands
+- **Auto-updates** — Refreshes when solar data or live spots change
+- **Compact bar chart** — Sorted by score with color-coded fill bars and hover tooltips showing component breakdown
+
+### DX Cluster Live TCP + RBN (v0.70.0)
+- **Real-time DXC** — Lazy TCP telnet connection to `dxc.ai8w.net:7300` (configurable via `DXC_TCP_HOST`/`DXC_TCP_PORT` env vars). Spots stream via Server-Sent Events to all connected clients. 500-spot ring buffer with 1-hour TTL.
+- **Reverse Beacon Network** — Same architecture for RBN (`telnet.reversebeacon.net:7000`). New "RBN" source tab with skimmer, dB, and WPM columns.
+- **SSE protocol** — `init` (current ring), `message` (new spot), `heartbeat` (30s keep-alive), `status` (TCP state changes)
+- **Smart connection lifecycle** — TCP connects when first SSE client subscribes, reconnects with 30s backoff on disconnect, idles and disconnects after 5 minutes with no clients
+- **Hostedmode fallback** — TCP endpoints skipped when `HOSTED_MODE=1`; client falls back to existing HTTP polling
+- **DXC HTTP polling skip** — Client skips `/api/spots/dxc` HTTP polling when SSE stream is active
+
+### Files changed
+- New: `src/band-score.js`
+- Modified: `server.js`, `src/constants.js`, `src/feature-flags.js`, `src/state.js`, `src/main.js`, `src/solar.js`, `src/live-spots.js`, `src/refresh.js`, `src/source.js`, `public/index.html`, `public/style.css`
+
+---
 ## v0.68.9 — Heatmap Memory Optimization (CODEX-016 Complete)
 **2026-03-16**
 

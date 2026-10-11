@@ -3,6 +3,32 @@
 Changelog for HamTab, organized by version. Each release on the `lanmode` branch gets a [GitHub Release](https://github.com/stevencheist/HamTabv1/releases) tag for the auto-update system.
 
 ---
+## v0.74.1 (2026-10-10)
+
+Covers everything since v0.70.0. Self-hosted installs on v0.64–v0.73 will see this as their update.
+
+### New
+- **Daylight theme + Auto** — High-contrast light theme for outdoor and bright-sun use. The new **Auto** setting (now the default) follows your computer's light/dark mode and switches live, e.g. at sunrise. Pick any theme in Config → Appearance; an explicit choice always sticks. The map switches to a light basemap in Daylight.
+- **Frequency and sub-band filters** — Min/max MHz range filter, plus CW / Data / SSB sub-band chips when a single band is selected (ITU Region 2 band plans).
+- **Map watermark fix** — Paste your own free CARTO API key in Config → Services → Map Tiles to remove the "API KEY REQUIRED" stamp. The key stays in your browser.
+- **In-app dialogs** — Confirmations and prompts now appear inside HamTab instead of browser pop-ups.
+
+### Fixed — upstream data sources
+Several data providers changed or retired their feeds; HamTab now follows them.
+- **DX Cluster (DXC) tab** — Fixed "Invalid Date", and the DX station and spotter were swapped (map pins were at the spotter's location). LoTW/eQSL markers now show.
+- **VOACAP / band predictions** — Were stuck at SSN 50 because NOAA's old sunspot forecast stopped updating in 2022. Now uses the current NOAA forecast (much more realistic upper-band predictions).
+- **Space Wx** — Kp, solar wind and Bz graphs were empty after NOAA format changes; solar wind and Bz now show the last 24 hours. SFI graph draws its line again; X-ray uses the standard 0.1–0.8 nm channel (was reading ~2× low).
+- **Contests** — Widget was always empty; now uses the WA7BNM calendar's official RSS feed with dates for every contest.
+- **Spot times** — POTA and WSPR times are now treated as UTC, fixing the Time column and age filter being off by your time-zone offset.
+- **Weather radar** — No more "Zoom Level Not Supported" tiles when zoomed in.
+- **Solar / DXpeditions / Moon** — Sun animation no longer repeats frames; DXpeditions spanning New Year get dates; moon image no longer hardcoded to 2026.
+- **Satellites** — An invalid N2YO API key now shows an error instead of an empty list.
+- **Feedback** — Self-hosted installs can send feedback again (relay to hamtab.net is on by default; set `FEEDBACK_RELAY_ENABLED=0` to disable).
+
+### Changed
+- **SOTA spots temporarily removed** — SOTA retired the API HamTab used, and its replacement requires developer registration and approval. The SOTA tab is hidden until that's done; SOTA summit references still work everywhere else.
+
+---
 ## v0.70.0 — Band Opportunity Score + DX Cluster TCP/RBN Live Feeds
 **2026-03-16**
 
